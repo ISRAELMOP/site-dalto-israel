@@ -1,0 +1,8 @@
+PERCEBER CORES 3.0
+1. Abra index.html em um navegador moderno.
+2. Mantenha a pasta imagens junto ao arquivo index.html.
+3. A aba Administração apresenta 8 registros FICTÍCIOS, apenas para testar gráficos e exportação.
+4. Registros reais só aparecem depois de uma pessoa voluntária adulta preencher o formulário.
+5. Dados em IndexedDB são locais ao navegador/dispositivo; não há servidor ou sincronização.
+6. Imagens SVG incluídas são ilustrações abstratas originais, NÃO pranchas oficiais de Ishihara e NÃO são validadas.
+7. Dados simulados não são evidência de aplicação comunitária e devem ser removidos/identificados separadamente em qualquer relatório.
